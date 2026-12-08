@@ -15,7 +15,7 @@ FROM members
 JOIN trips ON members.member_id = trips.member_id
 GROUP BY members.member_id
 HAVING COUNT(trips.trip_id) > 10
-ORDER BY total_trips DESC, members.last_namr ASC;
+ORDER BY total_trips DESC, members.last_name ASC;
 
 -- W3
 SELECT trips.trip_id,
@@ -36,14 +36,14 @@ JOIN trips ON stations.station_id = trips.start_station
 WHERE trips.start_time LIKE '2026-11-%'
 GROUP BY stations.station_id
 HAVING COUNT(trips.trip_id) > 5
-ORDER BY total_trips DESC, stations.namr ASC;
+ORDER BY total_trips DESC, stations.name ASC;
 
 -- W5
 SELECT members.last_name,
        ROUND(SUM(trips.cost), 2) AS total_cost
 FROM members
 JOIN trips ON members.member_id = trips.member_id
-JOIN bikes ON trips.bikes_id = bikes.bike_id
+JOIN bikes ON trips.bike_id = bikes.bike_id
 WHERE bikes.bike_type = 'electric'
 GROUP BY members.member_id
 HAVING SUM(trips.cost) > 50
