@@ -1,0 +1,8 @@
+--How many restaurants does Leeds Eats have?
+--2. What is the most expensive menu item's price? And the cheapest?
+--3. What is the average rating of an order? Round it to 2 decimal places and name the column sensibly.
+--4. How many menu items are vegetarian?
+--5. What is the total of all delivery fees Leeds Eats has charged?
+--6. How many orders were placed in November 2026?
+--7. SELECT COUNT(*), COUNT(phone) FROM customers; Will the two numbers be the same? What does the difference tell you?
+--8. Stretch: How many different cuisines are there? (Hint: DISTINCT

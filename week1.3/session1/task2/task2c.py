@@ -4,6 +4,7 @@
 # the `with` statement closes the file automatically as the block of code finishes executing
 
 with open('file_data.txt', 'r') as file:  
+# "r" is a shortcut of "Read"
 
     while True:
         # read by character
@@ -21,3 +22,4 @@ with open('file_data.txt', 'r') as file:
 # We use 'break' to exit the reading process at the end of the file.
 
 # Why do we use an infinite 'while True' loop for this process?
+#Because we do not know in advance how many characters are in the file. The loop continues reading until the end of the file is reached, then the break statement exits the loo

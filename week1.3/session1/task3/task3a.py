@@ -5,7 +5,7 @@ i = 0
 while i < 20:
     i = i + 1
     
-    if i % 3 == 0:
+    if i % 3 == 0: # we can also use  if not i % 3:
         continue
     
     print(i)
